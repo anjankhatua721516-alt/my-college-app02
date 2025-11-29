@@ -6,9 +6,10 @@ declare const L: any;
 
 interface ContactProps {
   onSubmit: (msg: { name: string; email: string; subject: string; message: string; location?: any }) => void;
+  siteConfig?: any;
 }
 
-const Contact: React.FC<ContactProps> = ({ onSubmit }) => {
+const Contact: React.FC<ContactProps> = ({ onSubmit, siteConfig }) => {
   const [formData, setFormData] = useState({ name: '', email: '', subject: 'Admission Inquiry', message: '' });
   const [locationData, setLocationData] = useState<any>(null);
   const [isSent, setIsSent] = useState(false);
@@ -135,13 +136,13 @@ const Contact: React.FC<ContactProps> = ({ onSubmit }) => {
             <div className="bg-black p-6 border-2 border-white hover:bg-white hover:text-black transition-colors group">
               <Phone size={32} className="mb-4 text-rez-pink group-hover:text-black" />
               <h4 className="text-xl font-black uppercase">Phone</h4>
-              <p className="font-mono text-sm font-bold">+91 3222 275 847</p>
+              <p className="font-mono text-sm font-bold">{siteConfig?.contactPhone || "+91 3222 275 847"}</p>
             </div>
 
             <div className="bg-black p-6 border-2 border-white hover:bg-white hover:text-black transition-colors group">
               <Mail size={32} className="mb-4 text-rez-pink group-hover:text-black" />
               <h4 className="text-xl font-black uppercase">Email</h4>
-              <p className="font-mono text-sm font-bold">bca@medinipur.ac.in</p>
+              <p className="font-mono text-sm font-bold">{siteConfig?.contactEmail || "bca@medinipur.ac.in"}</p>
             </div>
           </div>
         </div>

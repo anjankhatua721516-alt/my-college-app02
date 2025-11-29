@@ -34,7 +34,7 @@ const Home: React.FC<HomeProps> = ({ heroUI, homeStats }) => {
     <div className="w-full max-w-[1200px] mx-auto">
       
       {/* --- Hero Section (Collage Style) --- */}
-      <div className="relative min-h-[70vh] flex flex-col items-center justify-center mb-32 bg-gradient-to-b from-rez-purple/20 to-transparent md:from-rez-purple/10">
+      <div className="relative min-h-[70vh] flex flex-col items-center justify-center mb-32">
         {/* Floating Stickers */}
         {/* Floating Stickers - Visible on Mobile now with adjusted positioning */}
         <div className="absolute top-4 left-4 md:top-10 md:left-10 bg-rez-pink text-black font-black px-4 py-2 md:px-6 md:py-3 border-2 border-white sticker-2 shadow-[4px_4px_0px_white] md:shadow-[6px_6px_0px_white] z-20 text-sm md:text-base transform -rotate-6 md:rotate-0">

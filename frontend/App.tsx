@@ -132,7 +132,7 @@ function App() {
               <Route path="/notices" element={<Notices noticeData={noticeData} />} />
               <Route path="/resources" element={<Resources resourceData={resourceData} />} />
               <Route path="/syllabus" element={<Syllabus syllabusData={syllabusData} />} />
-              <Route path="/contact" element={<Contact onSubmit={handleNewMessage} />} />
+              <Route path="/contact" element={<Contact onSubmit={handleNewMessage} siteConfig={siteConfig} />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Layout>

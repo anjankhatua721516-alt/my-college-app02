@@ -66,7 +66,9 @@ const siteConfigSchema = new mongoose.Schema({
   logoImage: String,
   twitterUrl: String,
   linkedinUrl: String,
-  facebookUrl: String
+  facebookUrl: String,
+  contactPhone: { type: String, default: "+91 3222 275 847" },
+  contactEmail: { type: String, default: "bca@medinipur.ac.in" }
 });
 
 // 9. Hero & Stats Schema (Home Page)
